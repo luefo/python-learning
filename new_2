@@ -1,0 +1,6 @@
+name = "aryan"
+age = 19 
+money = 5000
+print(name)
+print(age)
+print(money)
